@@ -1,0 +1,34 @@
+[
+    {
+        "id": "BK-002",
+        "kode": "BK-002",
+        "judul": "Dasar-Dasar PHP & Pemrosesan Form Web",
+        "penulis": "Andi Kristanto",
+        "kategori": "Pemrograman",
+        "stok": 3
+    },
+    {
+        "id": "BK-003",
+        "kode": "BK-003",
+        "judul": "Perancangan Basis Data Relasional",
+        "penulis": "Fathansyah",
+        "kategori": "Basis Data",
+        "stok": 5
+    },
+    {
+        "id": "BK-004",
+        "kode": "BK-004",
+        "judul": "Jaringan Komputer & Protokol HTTP",
+        "penulis": "Onno W. Purbo",
+        "kategori": "Jaringan",
+        "stok": 2
+    },
+    {
+        "id": "BK-005",
+        "kode": "BK-005",
+        "judul": "Etika Profesi & Literasi Digital",
+        "penulis": "Siti Nurhaliza",
+        "kategori": "Umum",
+        "stok": 6
+    }
+]

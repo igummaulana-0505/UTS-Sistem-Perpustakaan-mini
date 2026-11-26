@@ -1,0 +1,30 @@
+[
+    {
+        "id": "AGT-001",
+        "nim": "17241009",
+        "nama": "Mugi Maulana",
+        "kelas": "TI.5A",
+        "status": "Aktif"
+    },
+    {
+        "id": "AGT-002",
+        "nim": "17241014",
+        "nama": "Rina Oktaviani",
+        "kelas": "TI.5A",
+        "status": "Aktif"
+    },
+    {
+        "id": "AGT-003",
+        "nim": "17241021",
+        "nama": "Dimas Pratama",
+        "kelas": "TI.5B",
+        "status": "Aktif"
+    },
+    {
+        "id": "AGT-004",
+        "nim": "17241033",
+        "nama": "Nadia Kusuma",
+        "kelas": "SI.5A",
+        "status": "Nonaktif"
+    }
+]

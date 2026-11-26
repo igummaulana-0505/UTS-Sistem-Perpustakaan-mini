@@ -1,0 +1,41 @@
+[
+    {
+        "id": "PJM-001",
+        "anggota_id": "AGT-001",
+        "nama_anggota": "Mugi Maulana",
+        "buku_id": "BK-001",
+        "judul_buku": "Pemrograman Web Modern dengan HTML5 & CSS3",
+        "tanggal_pinjam": "2026-11-22",
+        "lama_pinjam": 7,
+        "jatuh_tempo": "2026-11-29",
+        "kategori_durasi": "Pinjam Reguler",
+        "layanan": "Bawa Pulang",
+        "status": "Dipinjam"
+    },
+    {
+        "id": "PJM-002",
+        "anggota_id": "AGT-002",
+        "nama_anggota": "Rina Oktaviani",
+        "buku_id": "BK-003",
+        "judul_buku": "Perancangan Basis Data Relasional",
+        "tanggal_pinjam": "2026-11-20",
+        "lama_pinjam": 3,
+        "jatuh_tempo": "2026-11-23",
+        "kategori_durasi": "Pinjam Singkat",
+        "layanan": "Bawa Pulang",
+        "status": "Dikembalikan"
+    },
+    {
+        "id": "PJM-003",
+        "anggota_id": "AGT-003",
+        "nama_anggota": "Dimas Pratama",
+        "buku_id": "BK-004",
+        "judul_buku": "Jaringan Komputer & Protokol HTTP",
+        "tanggal_pinjam": "2026-11-25",
+        "lama_pinjam": 10,
+        "jatuh_tempo": "2026-12-05",
+        "kategori_durasi": "Pinjam Panjang",
+        "layanan": "Baca di Tempat",
+        "status": "Dipinjam"
+    }
+]
